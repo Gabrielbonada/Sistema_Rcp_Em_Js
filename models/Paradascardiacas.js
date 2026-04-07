@@ -1,25 +1,25 @@
-const mongoose = riquire("mongoose");
+const mongoose = require("mongoose");
 
 const cicloRCPSchema = new mongoose.Schema({
     numero: { type: Number, required: true },
-    inicio: { type: Date, default: data.now },
-    fim: { Type: Date },
-    duracaosegundos: { Type: Number },
-    responsavel: { Type: String }
+    inicio: { type: Date, default: Date.now },
+    fim: { type: Date },
+    duracaosegundos: { type: Number },
+    responsavel: { type: String }
 })
 
 const adminisracaomedicamentoSchema = new mongoose.Schema({
-    nome: { Type: String, riquire: true },
-    DoseMg: { Type: Number, riquire: true },
-    DoseMl: { Type: Number },
+    nome: { type: String, riquired: true },
+    DoseMg: { type: Number, riquired: true },
+    DoseMl: { type: Number },
     concentracaoMGML: { type: Number },
-    usuario: { Type: String, riquire: true },
-    horaAdministracao: { Type: Date, default: Date.now }
+    usuario: { type: String, riquired: true },
+    horaAdministracao: { type: Date, default: Date.now }
 })
 
 const desfribiladorSchema = new mongoose.Schema({
-    joules: { Type: Number, required },
-    tipo: { Type: String, enum: ["manofasico", "bifasico"], default: "bifasico" },
+    joules: { type: Number, required : true  },
+    tipo: { type: String, enum: ["manofasico", "bifasico"], default: "bifasico" },
     usuario: { type: String, required: true },
     horario: { type: Date, default: Date.now }
 })

@@ -10,7 +10,7 @@ const ProfissionalSchema = new mongoose.Schema({
         require: true
     },
     registro: { Type: String },
-    ativo: { type: boolean, default: true }
+    ativo: { type: Boolean, default: true }
 }, { timeStamp: true }
 
 )
